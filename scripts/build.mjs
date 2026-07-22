@@ -103,6 +103,7 @@ const output = {
 };
 
 await mkdir(outputDir, { recursive: true });
+await writeFile(resolve(outputDir, 'holidays-2026.md'), source);
 await writeFile(resolve(outputDir, 'holidays-2026.json'), `${JSON.stringify(output, null, 2)}\n`);
 await writeFile(resolve(outputDir, 'china-mainland-holidays.ics'), buildIcs(items));
 

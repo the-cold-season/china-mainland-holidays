@@ -2,6 +2,7 @@
 
 本项目将人工维护的 2026 年节假日 Markdown 转换为两种产物：
 
+- GitHub Pages 上的 `holidays-2026.md`：供人阅读和审阅。
 - GitHub Pages 上的 `holidays-2026.json`：供 PIM Agent 在线查询工作日、法定假日与调休上班日；不作为本地持久数据使用。
 - `docs/china-mainland-holidays.ics`：供 Apple Calendar 通过 HTTPS 订阅。
 
